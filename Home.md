@@ -28,7 +28,6 @@ Return Type:  	        integer type
 			success status is returned if key is successfully added to inventory file
 			failure status otherwise
 
-``````````
 Function:     		get_keys
 Description:  		loads all the keys in the character array
 Input param:  		NULL
@@ -102,8 +101,10 @@ Description:  		displays all the entries in inventory table
 Input param:  		NULL
 Return Type:  	        NULL
 
+``````````
 
 Below is the prototype of all the functions:
+``````````
 int add_key();
 char ** get_keys();
 char ** get_properties();
@@ -114,5 +115,6 @@ int * search_key(char array[]);
 int * search_property(char property[]);
 void search_any(char c_array[], int i_array[100][2]);
 void print();
+``````````
 
 The best way to understand is to run the supplied main file and learn the usage. 
