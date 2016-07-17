@@ -32,7 +32,7 @@ Function:               get_keys
 Description:            loads all the keys in the character array
 Input param:            NULL
 Return Type:  	        pointer to character array
-		        on success character array holding all keys
+                        on success character array holding all keys
                         NULL otherwise
 		
 Function:               get_properties
