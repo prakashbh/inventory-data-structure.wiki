@@ -19,7 +19,7 @@ The motive of inventory table is to hold the data with keywords and properties. 
 # Functionality
 
 The design of the table incorporates the following properties:
-
+``````````
 Function:		add_key
 Description:  		reads the data from the file and loads the key and the details
 			into the inventory-table present in main memory
@@ -28,7 +28,7 @@ Return Type:  	        integer type
 			success status is returned if key is successfully added to inventory file
 			failure status otherwise
 
-
+``````````
 Function:     		get_keys
 Description:  		loads all the keys in the character array
 Input param:  		NULL
@@ -36,7 +36,7 @@ Return Type:  	        pointer to character array
 		        on success character array holding all keys
 			NULL otherwise
 		
-
+``````````
 Function:     		get_properties
 Description:  		loads all the properties in the string array
 Input param:  		NULL
