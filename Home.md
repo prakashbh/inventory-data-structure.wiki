@@ -28,76 +28,76 @@ Return Type:            integer type
                         success status is returned if key is successfully added to inventory file
                         failure status otherwise
 
-Function:     		get_keys
-Description:  		loads all the keys in the character array
-Input param:  		NULL
+Function:               get_keys
+Description:            loads all the keys in the character array
+Input param:            NULL
 Return Type:  	        pointer to character array
 		        on success character array holding all keys
-			NULL otherwise
+                        NULL otherwise
 		
-Function:     		get_properties
-Description:  		loads all the properties in the string array
-Input param:  		NULL
-Return Type:  	        character type
-			on success character array holding all properties 
-			NULL otherwise
+Function:               get_properties
+Description:            loads all the properties in the string array
+Input param:            NULL
+Return Type:            character type
+                        on success character array holding all properties 
+                        NULL otherwise
 
 
-Function:     		get_key_properties
-Description:  	        loads all the properties for the given index of key,
- 	                from inventory table in the supplied array 
-Input param:  		key's index number for which all its properties has to be loaded
+Function:               get_key_properties
+Description:            loads all the properties for the given index of key,
+                        from inventory table in the supplied array 
+Input param:            key's index number for which all its properties has to be loaded
 Return Type:  	        pointer to character array
-			character array is returned holding all properties for given key
-			NULL otherwise
+                        character array is returned holding all properties for given key
+                        NULL otherwise
 
 
-Function:     		get_key_name
-Description: 		gets the name of the keyword at the specified location
-Input param:  		integer value which mentions the index
+Function:               get_key_name
+Description:            gets the name of the keyword at the specified location
+Input param:            integer value which mentions the index
 Return Type:  	        pointer to character array
-			returns the key if index exists
-			COUNT_EXCEED_ERROR otherwise
+                        returns the key if index exists
+                        COUNT_EXCEED_ERROR otherwise
 
 
-Function:    		get_property_name
-Description:  		gets the name of the specification at the specified location
-Input param:  		integer value which mentions the index
+Function:               get_property_name
+Description:            gets the name of the specification at the specified location
+Input param:            integer value which mentions the index
 Return Type:  	        pointer to character array 
-			returns the property if index exists
-			COUNT_EXCEED_ERROR otherwise
+                        returns the property if index exists
+                        COUNT_EXCEED_ERROR otherwise
 
 
-Function:     		search_key
-Description:  		gets the index of the keyword to be searched
-Input param:  		character array which holds keyword to be searched
+Function:               search_key
+Description:            gets the index of the keyword to be searched
+Input param:            character array which holds keyword to be searched
 Return Type:  	        pointer to integer array
-			returns the keyword index if key exists
-			NULL value otherwise
+                        returns the keyword index if key exists
+                        NULL value otherwise
 
 
-Function:     		search_property
-Description:  		gets the index of the property to be searched
-Input param:  		character array which holds property to be searched
+Function:               search_property
+Description:            gets the index of the property to be searched
+Input param:            character array which holds property to be searched
 Return Type:  	        point to integer array
-			returns the properties index if property exists
-			NULL value otherwise
+                        returns the properties index if property exists
+                        NULL value otherwise
 
 
-Function:     		search_any
-Description:  		searches for the given word in the entire table, for all the occurrences
-			returns indexes of all occurrences of word if search word exists,
-			returns -1 otherwise.
-			variable to hold indices will be supplied as input param
-Input param:  		character array, word to be searched and integer array
-			to hold the indexes of found locations
+Function:               search_any
+Description:            searches for the given word in the entire table, for all the occurrences
+                        returns indexes of all occurrences of word if search word exists,
+                        returns -1 otherwise.
+                        variable to hold indices will be supplied as input param
+Input param:            character array, word to be searched and integer array
+                        to hold the indexes of found locations
 Return Type:  	        NULL
 
 
-Function:    		print
-Description:  		displays all the entries in inventory table
-			formatting might not look cleaner if the table size is large
-Input param:  		NULL
+Function:               print
+Description:            displays all the entries in inventory table
+                        formatting might not look cleaner if the table size is large
+Input param:            NULL
 Return Type:  	        NULL
 
 ``````````
