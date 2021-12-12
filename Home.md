@@ -117,3 +117,5 @@ void print();
 ``````````
 
 The best way to understand is to run the supplied main file and learn the usage. 
+
+**Note: ** A function print_format() is available in the source code version which can be used to print the inventory output clean and clear. 
